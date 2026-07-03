@@ -1,0 +1,6 @@
+{
+  "name": "Smart Home AI Experience Center",
+  "description": "An end-to-end full-stack AI-powered system that enhances customer experience for smart home devices using Machine Learning, Deep Learning, NLP, Small Language Models, Generative AI, and Agentic AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
